@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 10/12/2026, 3:15:30 p. m.*
+> *Actualizado automáticamente: 10/12/2026, 3:18:57 p. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -9,7 +9,7 @@
 - **Fecha límite RSVP:** 25 de Diciembre de 2026
 - **Dresscode:** Dresscode - Casual Jardín
 - **Progreso Checklist:** 7/20 completadas (0 en proceso, 13 pendientes)
-- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **27 pases confirmados** (16 grupos) | ⏳ 44 pendientes | ❌ 0 declinados
+- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **28 pases confirmados** (17 grupos) | ⏳ 43 pendientes | ❌ 0 declinados
 
 ## ✅ 2. Checklist de Planificación
 | ID | Fase | Tarea | Estado | Prioridad | Notas |
@@ -53,7 +53,7 @@
 |---|---|---|---|---|---|---|---|---|
 | INV-001 | Emilia Contreras | - | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-002 | Rigoberto Aguilar | 50364352578 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
-| INV-003 | Carlos Aguilar | 50378978943 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
+| INV-003 | Carlos Aguilar | 50378978943 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Confirmo |
 | INV-004 | Esperanza Contreras | 50376241312 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-005 | Manuel Campos | 50370671954 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-006 | Daniel Quintanilla | 50370257617 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Gracias gordovai vamos a estar |
