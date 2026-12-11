@@ -159,45 +159,59 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 1000);
   }
 
-  // --- 3. LÓGICA DEL FORMULARIO DE CONFIRMACIÓN (INDEPENDIENTE EN GITHUB + GOOGLE APPS SCRIPT) ---
+  // --- 3. LÓGICA DEL FORMULARIO DE CONFIRMACIÓN (CONECTADO EN VIVO A WEDDING-WPP + GITHUB PAGES) ---
   const form = document.getElementById('rsvp-form');
   const message = document.getElementById('rsvp-message');
   const confirmDetail = document.getElementById('rsvp-confirm-detail');
-  const scriptURL = 'https://script.google.com/macros/s/AKfycbwc6kMhPUHet1cgQTWMoDJ0ZvCD7PTc0JkHQZLJoOMWFfOiG81rap7mKXiuwzjnbpMN3Q/exec';
+  const rsvpApiURL = 'https://globalnexussv.com/api/wedding-rsvp';
 
   if (form) {
-    form.addEventListener('submit', e => {
+    form.addEventListener('submit', async e => {
       e.preventDefault();
-      
+
       const btn = document.getElementById('btn-submit');
       const originalText = btn.innerText;
-      
+
       btn.disabled = true;
       btn.innerText = "ENVIANDO...";
 
       const formData = new FormData(form);
-      if (formData.get('Asistencia') === 'No') {
-        formData.set('Personas', '0');
-      }
+      const asistencia = String(formData.get('Asistencia') || 'Si');
+      const payload = {
+        codigo: String(formData.get('Codigo') || '').trim(),
+        nombre: String(formData.get('Nombre') || '').trim(),
+        telefono: String(formData.get('Telefono') || '').trim(),
+        asistencia,
+        personas: asistencia === 'No' ? 0 : Number(formData.get('Personas') || 1),
+        mensaje: String(formData.get('Mensaje') || '').trim()
+      };
 
-      fetch(scriptURL, { method: 'POST', body: formData, mode: 'no-cors' })
-        .then(() => {
-          form.style.display = "none";
-          if (confirmDetail) {
-            const nombre = formData.get('Nombre') || '';
-            const personas = formData.get('Personas') || '1';
-            confirmDetail.textContent = formData.get('Asistencia') === 'Si'
-              ? `¡Qué alegría, ${nombre}! Hemos registrado ${personas} cupo(s) confirmado(s).`
-              : `Gracias por avisarnos, ${nombre}. Hemos registrado tu respuesta.`;
-          }
-          message.style.display = "block";
-        })
-        .catch(error => {
-          console.error('Error RSVP:', error.message);
-          btn.disabled = false;
-          btn.innerText = originalText;
-          alert("Hubo un error al enviar tu confirmación. Por favor intenta de nuevo.");
+      try {
+        const res = await fetch(rsvpApiURL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
         });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) {
+          throw new Error(data.error || 'No se pudo registrar tu confirmación. Intenta de nuevo o responde al WhatsApp de tu invitación.');
+        }
+
+        form.style.display = "none";
+        if (confirmDetail) {
+          const nombre = data.nombre || payload.nombre || '';
+          const personas = data.pases_confirmados ?? payload.personas;
+          confirmDetail.textContent = data.estado === 'CONFIRMADO'
+            ? `¡Qué alegría, ${nombre}! Hemos registrado ${personas} ${personas === 1 ? 'cupo confirmado' : 'cupos confirmados'} en nuestra lista oficial.`
+            : `Gracias por avisarnos, ${nombre}. Hemos registrado tu respuesta en nuestra lista oficial.`;
+        }
+        message.style.display = "block";
+      } catch (error) {
+        console.error('Error RSVP:', error.message);
+        btn.disabled = false;
+        btn.innerText = originalText;
+        alert(error.message || "Hubo un error al enviar tu confirmación. Por favor intenta de nuevo o confirma por WhatsApp.");
+      }
     });
   }
 });
