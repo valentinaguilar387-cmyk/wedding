@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 11/12/2026, 8:52:40 a. m.*
+> *Actualizado automáticamente: 11/12/2026, 9:06:56 a. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -9,7 +9,7 @@
 - **Fecha límite RSVP:** 25 de Diciembre de 2026
 - **Dresscode:** Dresscode - Casual Jardín
 - **Progreso Checklist:** 7/20 completadas (0 en proceso, 13 pendientes)
-- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **33 pases confirmados** (19 grupos) | ⏳ 41 pendientes | ❌ 0 declinados
+- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **35 pases confirmados** (20 grupos) | ⏳ 40 pendientes | ❌ 0 declinados
 
 ## ✅ 2. Checklist de Planificación
 | ID | Fase | Tarea | Estado | Prioridad | Notas |
@@ -62,7 +62,7 @@
 | INV-009 | Luis Valencia | 50377376698 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-010 | Guillermo Marroquin | 50372485609 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-011 | Aaron Marroquin | 50360549608 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Asistencia confirmada |
-| INV-012 | Kevin Telule | 50370490074 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
+| INV-012 | Kevin Telule | 50370490074 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Felicidades |
 | INV-013 | Oscar Melgar | 50375089172 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-014 | Cristian Argueta | 50368452534 | Novio (Valentín) | - | 2 | 1 | **CONFIRMADO** | Sí, confirmo.
 
