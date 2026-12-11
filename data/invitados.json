@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:05:52.810Z",
+  "updated_at": "2026-12-11T19:25:28.705Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -209,19 +209,20 @@
       "lado": "Novio (Valentín)",
       "grupo": "Invitados del Novio",
       "pases_asignados": 2,
-      "pases_confirmados": 0,
+      "pases_confirmados": 2,
       "cupos": 2,
-      "confirmados": 0,
-      "estado": "PENDIENTE",
+      "confirmados": 2,
+      "estado": "CONFIRMADO",
       "mesa": "",
-      "mensaje": "",
+      "mensaje": "No me acuerdo que te puse en el primero q te mande pero Simon Simon buenos deseos jaja",
       "notas": "Importado de LISTADO.xlsx (Novio)",
-      "ultimo_contacto": "2026-11-23T21:36:01.529Z",
+      "ultimo_contacto": "2026-12-11T19:25:28.705Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-010",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:18:47.444Z",
       "wa_msg_id": "3EB0F1F3E30A570B6FBBCB",
-      "ultima_respuesta_wa": "Pregunta mi espisita si en la fiesta va haber perreo jaja"
+      "ultima_respuesta_wa": "Pregunta mi espisita si en la fiesta va haber perreo jaja",
+      "origen_confirmacion": "WEB_RSVP"
     },
     {
       "id": "INV-011",
