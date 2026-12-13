@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 12/12/2026, 9:46:51 p. m.*
+> *Actualizado automáticamente: 13/12/2026, 12:10:59 a. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -53,7 +53,7 @@
 |---|---|---|---|---|---|---|---|---|
 | INV-001 | Emilia Contreras | - | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-002 | Rigoberto Aguilar | 50364352578 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
-| INV-003 | Carlos Aguilar | 50378978943 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Confirmo |
+| INV-003 | Carlos Aguilar | 50378978943 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Si alumbró mira |
 | INV-004 | Esperanza Contreras | 50376241312 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-005 | Manuel Campos | 50370671954 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-006 | Daniel Quintanilla | 50370257617 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Gracias gordovai vamos a estar |

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:46:51.171Z",
+  "updated_at": "2026-12-13T06:10:59.249Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -60,14 +60,14 @@
       "confirmados": 1,
       "estado": "CONFIRMADO",
       "mesa": "",
-      "mensaje": "Confirmo",
+      "mensaje": "Si alumbró mira",
       "notas": "Importado de LISTADO.xlsx (Novio)",
-      "ultimo_contacto": "2026-12-13T03:46:51.171Z",
+      "ultimo_contacto": "2026-12-13T06:10:59.249Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-003",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:17:47.903Z",
       "wa_msg_id": "3EB04C727D34DA7BDAC28B",
-      "ultima_respuesta_wa": "🤭🤭"
+      "ultima_respuesta_wa": "Si alumbró mira"
     },
     {
       "id": "INV-004",
