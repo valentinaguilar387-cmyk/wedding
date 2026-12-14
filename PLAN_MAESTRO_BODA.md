@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 13/12/2026, 12:10:59 a. m.*
+> *Actualizado automáticamente: 14/12/2026, 10:07:07 a. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -9,7 +9,7 @@
 - **Fecha límite RSVP:** 25 de Diciembre de 2026
 - **Dresscode:** Dresscode - Casual Jardín
 - **Progreso Checklist:** 7/20 completadas (0 en proceso, 13 pendientes)
-- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **37 pases confirmados** (21 grupos) | ⏳ 39 pendientes | ❌ 0 declinados
+- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **39 pases confirmados** (22 grupos) | ⏳ 38 pendientes | ❌ 0 declinados
 
 ## ✅ 2. Checklist de Planificación
 | ID | Fase | Tarea | Estado | Prioridad | Notas |
@@ -58,7 +58,7 @@
 | INV-005 | Manuel Campos | 50370671954 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-006 | Daniel Quintanilla | 50370257617 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Gracias gordovai vamos a estar |
 | INV-007 | Eduardo Tobar | 50379889518 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
-| INV-008 | Doris Cea | 50378539447 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
+| INV-008 | Doris Cea | 50378539447 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Buenos días Valentín, pero ya confirmé |
 | INV-009 | Luis Valencia | 50377376698 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-010 | Guillermo Marroquin | 50372485609 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | No me acuerdo que te puse en el primero q te mande pero Simon Simon buenos deseos jaja |
 | INV-011 | Aaron Marroquin | 50360549608 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Asistencia confirmada |
