@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 14/12/2026, 10:07:07 a. m.*
+> *Actualizado automáticamente: 14/12/2026, 10:07:31 a. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -58,7 +58,7 @@
 | INV-005 | Manuel Campos | 50370671954 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-006 | Daniel Quintanilla | 50370257617 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Gracias gordovai vamos a estar |
 | INV-007 | Eduardo Tobar | 50379889518 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
-| INV-008 | Doris Cea | 50378539447 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Buenos días Valentín, pero ya confirmé |
+| INV-008 | Doris Cea | 50378539447 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Lo haré de nuevo |
 | INV-009 | Luis Valencia | 50377376698 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-010 | Guillermo Marroquin | 50372485609 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | No me acuerdo que te puse en el primero q te mande pero Simon Simon buenos deseos jaja |
 | INV-011 | Aaron Marroquin | 50360549608 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Asistencia confirmada |
