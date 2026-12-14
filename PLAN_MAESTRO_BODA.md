@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 14/12/2026, 3:21:19 p. m.*
+> *Actualizado automáticamente: 14/12/2026, 4:13:31 p. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -9,7 +9,7 @@
 - **Fecha límite RSVP:** 25 de Diciembre de 2026
 - **Dresscode:** Dresscode - Casual Jardín
 - **Progreso Checklist:** 7/20 completadas (0 en proceso, 13 pendientes)
-- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **43 pases confirmados** (24 grupos) | ⏳ 36 pendientes | ❌ 0 declinados
+- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **45 pases confirmados** (25 grupos) | ⏳ 35 pendientes | ❌ 0 declinados
 
 ## ✅ 2. Checklist de Planificación
 | ID | Fase | Tarea | Estado | Prioridad | Notas |
@@ -74,7 +74,7 @@ Gracias. |
 | INV-017 | Danilo Maldonado | 50377121661 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Iré con acompañante |
 | INV-018 | Edilberto Navarrete | 50377454951 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | hey gracias, si vamos a ir |
 | INV-019 | Walter Antonio | 50360256724 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Muchas gracias Vale. Me siento muy onrrado, primeramente Dios por ahí estaremos acompañando en tan grato evento. |
-| INV-020 | Dennis Wilber | 50369931409 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
+| INV-020 | Dennis Wilber | 50369931409 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Importado de LISTADO.xlsx (Novio) |
 | INV-021 | Henry Gutierrez | 50371906647 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
 | INV-022 | Jaime Figueroa | 50370081032 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Hoy si ca enserio pues ahi estaremos |
 | INV-023 | Diego Muñoz | 50378033499 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Confirmó |
