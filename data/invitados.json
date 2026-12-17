@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:11:17.660Z",
+  "updated_at": "2026-12-17T15:58:14.038Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -1079,18 +1079,19 @@
       "lado": "Novia (Liliana)",
       "grupo": "Invitados de la Novia",
       "pases_asignados": 1,
-      "pases_confirmados": 0,
+      "pases_confirmados": 1,
       "cupos": 1,
-      "confirmados": 0,
-      "estado": "PENDIENTE",
+      "confirmados": 1,
+      "estado": "CONFIRMADO",
       "mesa": "",
-      "mensaje": "",
+      "mensaje": "Por gracia de Dios se encontraron, y por su gracia permanecerán juntos.",
       "notas": "Importado de LISTADO.xlsx (Novia)",
-      "ultimo_contacto": "2026-11-23T21:53:38.843Z",
+      "ultimo_contacto": "2026-12-17T15:58:14.038Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-050",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:53:38.843Z",
-      "wa_msg_id": "3EB0A701AD6F2C8735C3F0"
+      "wa_msg_id": "3EB0A701AD6F2C8735C3F0",
+      "origen_confirmacion": "WEB_RSVP"
     },
     {
       "id": "INV-051",
