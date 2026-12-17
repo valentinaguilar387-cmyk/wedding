@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:18:49.073Z",
+  "updated_at": "2026-12-17T17:10:07.423Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -453,18 +453,19 @@
       "lado": "Novio (Valentín)",
       "grupo": "Invitados del Novio",
       "pases_asignados": 1,
-      "pases_confirmados": 0,
+      "pases_confirmados": 1,
       "cupos": 1,
-      "confirmados": 0,
-      "estado": "PENDIENTE",
+      "confirmados": 1,
+      "estado": "CONFIRMADO",
       "mesa": "",
-      "mensaje": "",
+      "mensaje": "Que Dios le bendiga infinitamente 🙏  y bendiga desde ya su hogar que el sea tu roca y los llene de su amor, paz y prosperidad",
       "notas": "Importado de LISTADO.xlsx (Novio)",
-      "ultimo_contacto": "2026-11-23T21:20:28.482Z",
+      "ultimo_contacto": "2026-12-17T17:10:07.423Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-021",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:20:28.482Z",
-      "wa_msg_id": "3EB06CF9B1705693C43C87"
+      "wa_msg_id": "3EB06CF9B1705693C43C87",
+      "origen_confirmacion": "WEB_RSVP"
     },
     {
       "id": "INV-022",
