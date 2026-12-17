@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:19:04.473Z",
+  "updated_at": "2026-12-17T13:40:39.748Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -1251,17 +1251,18 @@
       "grupo": "Invitados del Novio",
       "mesa": "",
       "pases_asignados": 2,
-      "pases_confirmados": 0,
+      "pases_confirmados": 2,
       "cupos": 2,
-      "confirmados": 0,
-      "estado": "PENDIENTE",
-      "mensaje": "",
+      "confirmados": 2,
+      "estado": "CONFIRMADO",
+      "mensaje": "Bendiciones",
       "notas": "Agregado por Valentín vía WhatsApp",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-059",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:54:17.674Z",
-      "ultimo_contacto": "2026-11-23T21:54:17.674Z",
-      "wa_msg_id": "3EB07EA9A95228DD771030"
+      "ultimo_contacto": "2026-12-17T13:40:39.748Z",
+      "wa_msg_id": "3EB07EA9A95228DD771030",
+      "origen_confirmacion": "WEB_RSVP"
     },
     {
       "id": "INV-060",
