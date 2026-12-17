@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 17/12/2026, 11:10:07 a. m.*
+> *Actualizado automáticamente: 17/12/2026, 11:11:16 a. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -75,7 +75,7 @@ Gracias. |
 | INV-018 | Edilberto Navarrete | 50377454951 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | hey gracias, si vamos a ir |
 | INV-019 | Walter Antonio | 50360256724 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Muchas gracias Vale. Me siento muy onrrado, primeramente Dios por ahí estaremos acompañando en tan grato evento. |
 | INV-020 | Dennis Wilber | 50369931409 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Importado de LISTADO.xlsx (Novio) |
-| INV-021 | Henry Gutierrez | 50371906647 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Que Dios le bendiga infinitamente 🙏  y bendiga desde ya su hogar que el sea tu roca y los llene de su amor, paz y prosperidad |
+| INV-021 | Henry Gutierrez | 50371906647 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Hola bro eeeeee mil gracias yo juraba que le di, de antemano muchas ☺️😊 bro ahí estaremos primero Dios |
 | INV-022 | Jaime Figueroa | 50370081032 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Hoy si ca enserio pues ahi estaremos |
 | INV-023 | Diego Muñoz | 50378033499 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Confirmó |
 | INV-024 | Luis Rodriguez | 50369919788 | Novio (Valentín) | - | 1 | 1 | **CONFIRMADO** | Confirmo |
