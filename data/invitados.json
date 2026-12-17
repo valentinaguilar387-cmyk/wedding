@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:36:33.138Z",
+  "updated_at": "2026-12-17T23:15:06.706Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -321,19 +321,19 @@
       "lado": "Novio (Valentín)",
       "grupo": "Invitados del Novio",
       "pases_asignados": 2,
-      "pases_confirmados": 2,
+      "pases_confirmados": 0,
       "cupos": 2,
-      "confirmados": 2,
-      "estado": "CONFIRMADO",
+      "confirmados": 0,
+      "estado": "DECLINADO",
       "mesa": "",
-      "mensaje": "Yo investigue y si llegamos",
+      "mensaje": "Negativo",
       "notas": "Importado de LISTADO.xlsx (Novio)",
-      "ultimo_contacto": "2026-12-17T22:36:33.138Z",
+      "ultimo_contacto": "2026-12-17T23:15:06.706Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-015",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:19:29.670Z",
       "wa_msg_id": "3EB02DADB3B65EA33B05FD",
-      "ultima_respuesta_wa": "De venida ubo otro choque tipo 1pm"
+      "ultima_respuesta_wa": "Negativo"
     },
     {
       "id": "INV-016",
