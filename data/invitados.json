@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:58:14.038Z",
+  "updated_at": "2026-12-17T16:03:31.484Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -1058,18 +1058,19 @@
       "lado": "Novia (Liliana)",
       "grupo": "Invitados de la Novia",
       "pases_asignados": 2,
-      "pases_confirmados": 0,
+      "pases_confirmados": 2,
       "cupos": 2,
-      "confirmados": 0,
-      "estado": "PENDIENTE",
+      "confirmados": 2,
+      "estado": "CONFIRMADO",
       "mesa": "",
       "mensaje": "",
       "notas": "Importado de LISTADO.xlsx (Novia)",
-      "ultimo_contacto": "2026-11-23T21:53:28.867Z",
+      "ultimo_contacto": "2026-12-17T16:03:31.484Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-049",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:53:28.867Z",
-      "wa_msg_id": "3EB0665DAE09F392068EAA"
+      "wa_msg_id": "3EB0665DAE09F392068EAA",
+      "origen_confirmacion": "WEB_RSVP"
     },
     {
       "id": "INV-050",
