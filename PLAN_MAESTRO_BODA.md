@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 17/12/2026, 5:15:27 p. m.*
+> *Actualizado automáticamente: 17/12/2026, 5:30:28 p. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -9,7 +9,7 @@
 - **Fecha límite RSVP:** 25 de Diciembre de 2026
 - **Dresscode:** Dresscode - Casual Jardín
 - **Progreso Checklist:** 7/20 completadas (0 en proceso, 13 pendientes)
-- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **67 pases confirmados** (39 grupos) | ⏳ 21 pendientes | ❌ 0 declinados
+- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **69 pases confirmados** (40 grupos) | ⏳ 20 pendientes | ❌ 0 declinados
 
 ## ✅ 2. Checklist de Planificación
 | ID | Fase | Tarea | Estado | Prioridad | Notas |
@@ -102,7 +102,7 @@ Reservado!!
 | INV-042 | Ariana Escobar | 50379714907 | Novia (Liliana) | - | 2 | 2 | **CONFIRMADO** | Importado de LISTADO.xlsx (Novia) |
 | INV-043 | Jose Martinez | 50360231579 | Novia (Liliana) | - | 1 | 1 | **CONFIRMADO** | Importado de LISTADO.xlsx (Novia) |
 | INV-044 | Luis Rodriguez | 50376901969 | Novia (Liliana) | - | 1 | 1 | **CONFIRMADO** | Confirmo |
-| INV-045 | David Merino | 50361016897 | Novia (Liliana) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
+| INV-045 | David Merino | 50361016897 | Novia (Liliana) | - | 2 | 2 | **CONFIRMADO** | Si, confirmo vamos dos |
 | INV-046 | Edwin Barrera | 50372866241 | Novia (Liliana) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
 | INV-047 | Brayan Siguenza | 50370458593 | Novia (Liliana) | - | 1 | 1 | **CONFIRMADO** | Importado de LISTADO.xlsx (Novia) |
 | INV-048 | Josefina Villatoro | 50378026593 | Novia (Liliana) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
