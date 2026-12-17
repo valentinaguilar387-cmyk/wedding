@@ -9,7 +9,7 @@
 - **Fecha límite RSVP:** 25 de Diciembre de 2026
 - **Dresscode:** Dresscode - Casual Jardín
 - **Progreso Checklist:** 7/20 completadas (0 en proceso, 13 pendientes)
-- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **55 pases confirmados** (31 grupos) | ⏳ 29 pendientes | ❌ 0 declinados
+- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **56 pases confirmados** (32 grupos) | ⏳ 28 pendientes | ❌ 0 declinados
 
 ## ✅ 2. Checklist de Planificación
 | ID | Fase | Tarea | Estado | Prioridad | Notas |
@@ -100,7 +100,7 @@ Reservado!!
 | INV-040 | Wendy Gonzalez | 50379981664 | Novia (Liliana) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
 | INV-041 | Arely Menjivar | 50373658215 | Novia (Liliana) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
 | INV-042 | Ariana Escobar | 50379714907 | Novia (Liliana) | - | 2 | 2 | **CONFIRMADO** | Importado de LISTADO.xlsx (Novia) |
-| INV-043 | Jose Martinez | 50360231579 | Novia (Liliana) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
+| INV-043 | Jose Martinez | 50360231579 | Novia (Liliana) | - | 1 | 1 | **CONFIRMADO** | Importado de LISTADO.xlsx (Novia) |
 | INV-044 | Luis Rodriguez | 50376901969 | Novia (Liliana) | - | 1 | 1 | **CONFIRMADO** | Confirmo |
 | INV-045 | David Merino | 50361016897 | Novia (Liliana) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
 | INV-046 | Edwin Barrera | 50372866241 | Novia (Liliana) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novia) |
