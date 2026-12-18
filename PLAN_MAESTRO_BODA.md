@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 18/12/2026, 9:54:23 a. m.*
+> *Actualizado automáticamente: 18/12/2026, 9:54:27 a. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -69,7 +69,7 @@
 Sólo iré yo.
 
 Gracias. |
-| INV-015 | Claudia Alfaro | 50371906620 | Novio (Valentín) | - | 2 | 0 | **DECLINADO** | No creo, porque el lic anda comprando regalos |
+| INV-015 | Claudia Alfaro | 50371906620 | Novio (Valentín) | - | 2 | 0 | **DECLINADO** | No ha venido |
 | INV-016 | Jenifer Avalos | 50372644796 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Va |
 | INV-017 | Danilo Maldonado | 50377121661 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Iré con acompañante |
 | INV-018 | Edilberto Navarrete | 50377454951 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | hey gracias, si vamos a ir |
