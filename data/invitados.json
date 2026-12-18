@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:33:29.973Z",
+  "updated_at": "2026-12-18T15:54:23.352Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -321,19 +321,19 @@
       "lado": "Novio (Valentín)",
       "grupo": "Invitados del Novio",
       "pases_asignados": 2,
-      "pases_confirmados": 2,
+      "pases_confirmados": 0,
       "cupos": 2,
-      "confirmados": 2,
-      "estado": "CONFIRMADO",
+      "confirmados": 0,
+      "estado": "DECLINADO",
       "mesa": "",
-      "mensaje": "Hey si ire",
+      "mensaje": "No creo, porque el lic anda comprando regalos",
       "notas": "Importado de LISTADO.xlsx (Novio)",
-      "ultimo_contacto": "2026-12-18T02:33:29.972Z",
+      "ultimo_contacto": "2026-12-18T15:54:23.352Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-015",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:19:29.670Z",
       "wa_msg_id": "3EB02DADB3B65EA33B05FD",
-      "ultima_respuesta_wa": "Anda a dormir mejor"
+      "ultima_respuesta_wa": "No creo, porque el lic anda comprando regalos"
     },
     {
       "id": "INV-016",
