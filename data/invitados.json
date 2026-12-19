@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:01:31.885Z",
+  "updated_at": "2026-12-19T06:28:41.769Z",
   "resumen": {
     "total_grupos": 60,
     "cupos_novio": 46,
@@ -278,18 +278,19 @@
       "lado": "Novio (Valentín)",
       "grupo": "Invitados del Novio",
       "pases_asignados": 2,
-      "pases_confirmados": 0,
+      "pases_confirmados": 1,
       "cupos": 2,
-      "confirmados": 0,
-      "estado": "PENDIENTE",
+      "confirmados": 1,
+      "estado": "CONFIRMADO",
       "mesa": "",
       "mensaje": "",
       "notas": "Importado de LISTADO.xlsx (Novio)",
-      "ultimo_contacto": "2026-11-23T21:19:12.722Z",
+      "ultimo_contacto": "2026-12-19T06:28:41.769Z",
       "link_invitacion": "https://valentinaguilar387-cmyk.github.io/wedding/?pase=VL-013",
       "invitacion_enviada": true,
       "fecha_envio": "2026-11-23T21:19:12.722Z",
-      "wa_msg_id": "3EB079FBA93DB46BE6DBF6"
+      "wa_msg_id": "3EB079FBA93DB46BE6DBF6",
+      "origen_confirmacion": "WEB_RSVP"
     },
     {
       "id": "INV-014",
