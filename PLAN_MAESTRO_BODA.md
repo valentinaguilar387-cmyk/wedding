@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 18/12/2026, 9:55:14 a. m.*
+> *Actualizado automáticamente: 18/12/2026, 8:28:47 p. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -60,7 +60,7 @@
 | INV-007 | Eduardo Tobar | 50379889518 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Encantados de asistir en este momento especial |
 | INV-008 | Doris Cea | 50378539447 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | A usted, nos veremos pronto |
 | INV-009 | Luis Valencia | 50377376698 | Novio (Valentín) | - | 1 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
-| INV-010 | Guillermo Marroquin | 50372485609 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | No me acuerdo que te puse en el primero q te mande pero Simon Simon buenos deseos jaja |
+| INV-010 | Guillermo Marroquin | 50372485609 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Dale |
 | INV-011 | Aaron Marroquin | 50360549608 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Asistencia confirmada |
 | INV-012 | Kevin Telule | 50370490074 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Felicidades |
 | INV-013 | Oscar Melgar | 50375089172 | Novio (Valentín) | - | 2 | 0 | **PENDIENTE** | Importado de LISTADO.xlsx (Novio) |
