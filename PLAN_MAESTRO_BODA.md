@@ -1,5 +1,5 @@
 # 💍 PLAN MAESTRO DE BODA — Valentín & Liliana
-> *Actualizado automáticamente: 21/12/2026, 11:05:39 a. m.*
+> *Actualizado automáticamente: 21/12/2026, 11:05:55 a. m.*
 
 ## 📊 1. Resumen Ejecutivo
 - **Novios:** Valentín & Liliana
@@ -9,7 +9,7 @@
 - **Fecha límite RSVP:** 25 de Diciembre de 2026
 - **Dresscode:** Dresscode - Casual Jardín
 - **Progreso Checklist:** 7/20 completadas (0 en proceso, 13 pendientes)
-- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **68 pases confirmados** (40 grupos) | ⏳ 19 pendientes | ❌ 1 declinados
+- **Invitados y Confirmaciones (RSVP):** 60 grupos registrados (99 pases asignados) | ✅ **70 pases confirmados** (41 grupos) | ⏳ 19 pendientes | ❌ 0 declinados
 
 ## ✅ 2. Checklist de Planificación
 | ID | Fase | Tarea | Estado | Prioridad | Notas |
@@ -69,7 +69,7 @@
 Sólo iré yo.
 
 Gracias. |
-| INV-015 | Claudia Alfaro | 50371906620 | Novio (Valentín) | - | 2 | 0 | **DECLINADO** | No ha venido |
+| INV-015 | Claudia Alfaro | 50371906620 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Si agregame a la lista de invitados |
 | INV-016 | Jenifer Avalos | 50372644796 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Va |
 | INV-017 | Danilo Maldonado | 50377121661 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | Iré con acompañante |
 | INV-018 | Edilberto Navarrete | 50377454951 | Novio (Valentín) | - | 2 | 2 | **CONFIRMADO** | hey gracias, si vamos a ir |
